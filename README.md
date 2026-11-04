@@ -2,24 +2,29 @@
 
 *Unofficial reference library: not an official FSSA product.*
 
-[![site: live](https://img.shields.io/badge/site-live-brightgreen)](https://jamescordrey-ops.github.io/fssa-medicaid-search/) ![documents: 7,263](https://img.shields.io/badge/documents-7%2C263-blue) ![corpus: g0014 · Oct 23, 2026](https://img.shields.io/badge/corpus-g0014_%C2%B7_Oct_23%2C_2026-informational) ![server: included in this repo](https://img.shields.io/badge/server-included_in_this_repo-blue) [![Built with AI](https://img.shields.io/badge/Built_with-AI-blueviolet)](#the-server-sara-included-in-this-repo)
+[![site: live](https://img.shields.io/badge/site-live-brightgreen)](https://jamescordrey-ops.github.io/fssa-medicaid-search/) ![documents: 6,209](https://img.shields.io/badge/documents-6%2C209-blue) ![corpus: g0020 · Nov 4, 2026](https://img.shields.io/badge/corpus-g0020_%C2%B7_Nov_4%2C_2026-informational) [![Built with AI](https://img.shields.io/badge/Built_with-AI-blueviolet)](#rebuilding)
 
 An Indiana search tool for FSSA, Medicaid, and Medicare policy
 documents. One project with two faces, both working over the same
 document corpus:
 
-- **The website** (the pages in this repo): a fast, fully offline
-  search over the document set. Two single-file HTML pages: no server,
+- **The website** (the pages in this repo): a fast static search
+  over the document set. A search page, a policy manuals page, an
+  eligibility screen, an FAQ, and one page per document. No server,
   no account, nothing to install. Open the page and search, from
   anywhere.
-- **The server** (SARA, source under [`server/`](server/)): a local
-  question-answering server that answers questions in sentences, with
-  citations, built from the same corpus.
+- **The server** ([SARA MCP](https://github.com/jamescordrey-ops/sara-mcp)):
+  a Model Context Protocol plug-in that gives an AI assistant
+  searchable access to the same manuals, with figures and source
+  links. The earlier local question-answering prototype is kept
+  under [`server/`](server/) for reference.
 
-**Live sites:**
+**Live site:**
 
-- Full: https://jamescordrey-ops.github.io/fssa-medicaid-search/
-- Mobile: https://jamescordrey-ops.github.io/fssa-medicaid-search/small-index.html
+- https://jamescordrey-ops.github.io/fssa-medicaid-search/
+- The full library for offline use is a GitHub Release on this
+  repo: see "Releases" (latest), or the download link in the
+  site footer.
 
 ## What this is for
 
@@ -31,12 +36,29 @@ exclusions, community spouse allowances, disaster payments, and the
 5-year lookback can be checked against the actual policy text in
 seconds.
 
-## Phase 2 (Oct 22, 2026)
+## The site
 
-- **Will I qualify?** (screen.html): rough screens for HIP, SNAP, and Medicaid waivers. The waiver screen is a port of SARA's five deterministic checks, validated against the 2,560-case determinations bank with zero failures. The screen never says no: unclear or over-limit results point to a caseworker.
-- **Policy Manuals page** (manuals.html): all 10 policy manuals in the corpus (795 documents), by chapter.
-- **Single version**: the separate mobile build is retired; small-index.html redirects here. Search is Indiana-first on near-ties, results always show their source link, and document text is reflowed for reading (documents that cannot be made readable show title and source link only).
-- **Offline**: a service worker makes the site work offline after a first visit. The full library, including local copies of all 6,731 original source documents, is a GitHub Release: "Download the full library for offline use."
+- **Search** (index.html): BM25-ranked full-text search with
+  stemming, synonyms, quoted-phrase, OR and -exclusion operators,
+  direct manual section-number lookup, best-bet pins and figure
+  answer cards for common questions, and program and topic filters
+  that compose with the search text. Ranking is Indiana-first on
+  near-ties, and every result shows its source link.
+- **Policy Manuals** (manuals.html): the policy manuals in the
+  corpus, by chapter.
+- **Am I Eligible** (screen.html): rough screens for HIP, SNAP, and
+  Medicaid waivers. The waiver screen is validated against a
+  2,560-case determinations bank with zero failures. The screen
+  never says no: unclear or over-limit results point to a
+  caseworker.
+- **FAQ** (faq.html): 50 expandable answers.
+- **Document pages** (doc/...): one page per document, with the
+  text reflowed for reading and the source link at the top.
+  Documents that cannot be made readable show title, citation, and
+  source link only.
+- **Offline**: there is no service worker. The offline route is
+  the release bundle: the full site plus local copies of the
+  original source documents, linked page to file.
 
 ## Corpus v2 (Oct 23, 2026)
 
@@ -47,17 +69,12 @@ seconds.
 
 ## What's inside
 
-**7,263 documents indexed** (rebuilt October 24, 2026): the 6,742 source
-documents of the 6,797-document SARA server corpus, generation
-g0013, plus 694 link-only entries added in generation g0014
-(title, citation, and source link, no body text). The corpus also holds 55 synthetic verified-answer
-records; those are baked answers, not source documents, and the
-library does not publish them. The v2 build’s hygiene pass removed dead
-pages and exact duplicates (7,391 corpus documents, 7,263
-indexed). The pages now carry a
-BM25-ranked search with stemming, synonyms, quoted-phrase, OR and
--exclusion operators, direct manual section-number lookup, a program
-filter, and an IHCPPM chapter browse list:
+**6,209 documents published** (corpus generation g0020,
+November 4, 2026), from a 6,440-record corpus. The corpus also
+holds 55 synthetic verified-answer records; those are baked
+answers, not source documents, and the library does not publish
+them. A build-time hygiene pass removes dead pages and exact
+duplicates.
 
 - **Indiana FSSA and Medicaid** - FSSA and DFR policy manuals
   (including the DFR chapter PDFs), Medicaid program and member pages,
@@ -78,36 +95,23 @@ filter, and an IHCPPM chapter browse list:
   difficulty-of-care guidance, and SNAP categorical-eligibility rules
   (added October 13, 2026)
 
-## Pages
-
-- **index.html** (about 89MB) - full version with complete document text
-- **small-index.html** (about 31MB) - lighter build for phones, same
-  document set and the same full-text search index (the on-page reader
-  shows a capped excerpt of each document)
-
-## The server: SARA (included in this repo)
-
-The other half of this tool lives under [`server/`](server/): SARA
-(Search And Retrieval Assistant), the local question-answering server
-for the same Indiana FSSA, Medicaid, and Medicare corpus. Where the
-website searches, the server answers: cited answers built from hybrid
-keyword + vector retrieval, a deterministic front door for the most
-common computations, and a model drafting chain with checks. It runs
-on the owner's PC (port 8471). The website is the always-available
-half of the project; the server is the half that answers questions in
-sentences. See [`server/README.md`](server/README.md) for the files
-and how it runs.
-
 ## Rebuilding
 
-The pages are generated from an export of the live server corpus
-(SQLite generation store on the server PC, exported read-only to JSONL)
-with `rebuild-fssa-pages.py` (full build) and `build-fssa-small.py`
-(mobile build) in the maintainer's workspace, then committed and pushed
-here; GitHub Pages serves the result within a few minutes (browser
-caches may hold the previous build for about 10 minutes).
+The library refreshes on a weekly cycle. Every registered source
+is fingerprinted against the previous cycle's baseline; changed
+sources are extracted and folded into a new corpus generation.
+The phase-one builder renders the site from the corpus export and
+the figures registry, and a probe gate (search yardstick, figure
+verification, layout and screen validations) must pass before
+anything publishes. Publishes are committed and pushed here;
+GitHub Pages serves the result within a few minutes. Each publish
+also refreshes an archive of the original source documents and
+rebuilds the offline bundle release. The figures registry only
+changes with the maintainer's approval: a cycle that moves a
+registered figure is held, not published.
 
 ## Limits
 
-The documents are a snapshot from October 19, 2026 (corpus generation g0013). Anything affecting
-benefits or eligibility should be confirmed with a caseworker or FSSA.
+The documents are a snapshot refreshed weekly (corpus generation
+g0020, November 4, 2026). Anything affecting benefits or
+eligibility should be confirmed with a caseworker or FSSA.
