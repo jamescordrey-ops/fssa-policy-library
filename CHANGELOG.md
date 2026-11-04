@@ -1,5 +1,13 @@
 # Change log - Indiana FSSA Policy Library (offline pages)
 
+## 2026-11-04 (generation g0020: weekly source update)
+
+- Weekly source check against the late-October baseline fingerprints. 70 documents refreshed with their current source text (58 pages and 12 PDFs): IHCP provider reference modules, the Anthem Healthy Benefits+ (HHW) handbook, IHCPPM Chapter 2000, and Chapter 2600 (the asset verification guidance in Chapter 2600 was re-verified against the live manual the same day).
+- Figures gate 49/49: no figure in the registry moved.
+- Probes: functional 85/85, did-you-mean 14/14.
+- Search quality: the long-flagged rank-1 loss on the unemployment query is fixed. One accepted trade, approved 2026-11-04: on the long-term care originals query the Long-Term Care Ombudsman page now ranks first and the previous top page second; the publish gate expectations were re-based to the measured g0020 values with no unaccepted losses.
+- The site is exactly the current 6,209-document build.
+
 ## 2026-10-28 (generation g0019: weekly source update)
 
 - Weekly source check of all 7,425 registered sources against the October 22-23 baseline fingerprints. 109 documents refreshed with their current source text (verified by like-for-like text comparison against the archived originals): IHCP provider reference modules republished October 27 (Dental Services, Obstetrical and Gynecological Services, FQHC and Rural Health Clinics), the revised CCDF Policy Manual, HIP work-requirements pages, Medicare DME coverage pages, Head Start pages, and other small edits.

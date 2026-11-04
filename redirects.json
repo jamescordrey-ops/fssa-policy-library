@@ -1,4 +1,6 @@
 {
+ "https://choosework.ssa.gov/index.html": "doc/home-choose-work-ticket-to-work-social-security/",
+ "https://choosework.ssa.gov/index.php/": "doc/home-choose-work-ticket-to-work-social-security/",
  "https://choosework.ssa.gov/index.php/search/node": "doc/search-choose-work-ticket-to-work-social-security/",
  "https://choosework.ssa.gov/legal-pages/feedback-test2.html": "doc/feedback-test/",
  "https://choosework.ssa.gov/library/wage-reporting/index.html": "doc/wage-reporting-ticket-to-work-social-security-4073/",
@@ -94,5 +96,6 @@
  "https://yourtickettowork.ssa.gov/index.php/program-operations/timely-progress-review": "doc/timely-progress-review-ticket-to-work/",
  "https://yourtickettowork.ssa.gov/index.php/program-operations/timely-progress-review/notices": "doc/notices-ticket-to-work/",
  "https://yourtickettowork.ssa.gov/index.php/program-operations/timely-progress-review/requirements": "doc/requirements-ticket-to-work/",
- "https://yourtickettowork.ssa.gov/index.php/state-vr-agencies/vr-basics": "doc/state-vr-agency-basics-ticket-to-work/"
+ "https://yourtickettowork.ssa.gov/index.php/state-vr-agencies/vr-basics": "doc/state-vr-agency-basics-ticket-to-work/",
+ "https://yourtickettowork.ssa.gov/program-operations/timely-progress-review.html": "doc/timely-progress-review-ticket-to-work/"
 }
