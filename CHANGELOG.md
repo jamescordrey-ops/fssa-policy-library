@@ -1,5 +1,8 @@
 # Change log - Indiana FSSA Policy Library (offline pages)
 
+## 2026-11-04 (g0020 fix: policy manuals page)
+
+- The Policy Manuals page showed the document count for a chosen manual but never listed the documents: every manual section after the first was built with a hidden marking the filter script cannot undo. Sections are no longer built hidden, and the filter now sets the page state when the page loads. Choosing SSA POMS now lists its 639 documents, and the topic chips still narrow within a manual. No other page changed.
 ## 2026-11-04 (generation g0020: weekly source update)
 
 - Weekly source check against the late-October baseline fingerprints. 70 documents refreshed with their current source text (58 pages and 12 PDFs): IHCP provider reference modules, the Anthem Healthy Benefits+ (HHW) handbook, IHCPPM Chapter 2000, and Chapter 2600 (the asset verification guidance in Chapter 2600 was re-verified against the live manual the same day).

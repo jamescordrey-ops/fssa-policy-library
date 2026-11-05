@@ -47,4 +47,7 @@
       applyFilters();
     });
   });
+  // Set the initial state from the controls (dropdown starts on
+  // "all"), so the page never depends on static visibility markup.
+  applyFilters();
 })();
