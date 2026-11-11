@@ -1,5 +1,14 @@
 # Change log - Indiana FSSA Policy Library (offline pages)
 
+## 2026-11-11 (generation g0021: weekly source update)
+
+- Weekly source check against the 2026-11-04 baseline fingerprints. 303 documents refreshed with their current source text (301 pages and 2 PDFs), including a Medicare wording change ("does not" to "doesn't") across the coverage pages, updated Indiana FSSA pages, and the DDRS HCBS waivers module and CMS Program Integrity manual chapter 3 PDFs.
+- Figures gate 49/49: no figure in the registry moved. The eligibility guide and Medicare Savings Programs pages changed bytes but are text-identical; the other figure sources are unchanged.
+- Probes: gate PASS (all yardstick sets at expected values, no unaccepted rank-1 losses), functional 85/85, did-you-mean 14/14.
+- Three pages enter and three leave the document list through the duplicate rules as refreshed texts changed which copies are exact duplicates; the document count stays 6,209.
+- This build adds the unified search layer files (term-sheet expansion and copy-for-AI toolbar) that the current builder produces; they were not part of the g0020 site.
+- Newly dead at source (last good text stays in the library): two FNS SNAP pages and one Indiana vocational rehabilitation page.
+
 ## 2026-11-04 (g0020 fix: policy manuals page)
 
 - The Policy Manuals page showed the document count for a chosen manual but never listed the documents: every manual section after the first was built with a hidden marking the filter script cannot undo. Sections are no longer built hidden, and the filter now sets the page state when the page loads. Choosing SSA POMS now lists its 639 documents, and the topic chips still narrow within a manual. No other page changed.

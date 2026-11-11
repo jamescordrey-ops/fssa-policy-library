@@ -28,7 +28,7 @@ window.BB_PINS = [
   ],
   "target_section_label": null,
   "doc": {
-   "di": 3686,
+   "di": 3687,
    "title": "SSA - POMS: SI 01130.620 - Disaster Assistance - 09/09/2022",
    "url": "https://secure.ssa.gov/poms.nsf/lnx/0501130620",
    "program": "Social Security",
@@ -93,7 +93,7 @@ window.BB_PINS = [
   ],
   "target_section_label": null,
   "doc": {
-   "di": 1171,
+   "di": 1174,
    "title": "DFR Policy Manual Ch 2600: Resources",
    "url": "https://secure.in.gov/fssa/dfr/files/2600.pdf",
    "program": "SNAP & cash assistance",
@@ -141,7 +141,7 @@ window.BB_PINS = [
   ],
   "target_section_label": null,
   "doc": {
-   "di": 3658,
+   "di": 3659,
    "title": "SSA - POMS: SI 01130.200 - Automobiles and Other Vehicles Used For Transportation - 12/11/2025",
    "url": "https://secure.ssa.gov/poms.nsf/lnx/0501130200",
    "program": "Social Security",
@@ -199,7 +199,7 @@ window.BB_PINS = [
   ],
   "target_section_label": null,
   "doc": {
-   "di": 1196,
+   "di": 1199,
    "title": "IHCPPM 3010.20.10 and 3455.15.10.10: Spousal Impoverishment Standards and Excess Shelter Allowance",
    "url": "https://in.gov/fssa/ompp/files/Medicaid_PM_3000.pdf#3010.20.10",
    "program": "Medicaid",
@@ -404,7 +404,7 @@ window.BB_PINS = [
   ],
   "target_section_label": null,
   "doc": {
-   "di": 2362,
+   "di": 2365,
    "title": "Medicare Savings Programs | Medicare",
    "url": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
    "program": "Medicare",
@@ -434,7 +434,7 @@ window.BB_PINS = [
   ],
   "target_section_label": null,
   "doc": {
-   "di": 3713,
+   "di": 3714,
    "title": "SSA - POMS: SI 01130.740 - Achieving a Better Life Experience (ABLE) Accounts - 02/26/2026",
    "url": "https://secure.ssa.gov/poms.nsf/lnx/0501130740",
    "program": "Social Security",
@@ -479,7 +479,7 @@ window.BB_PINS = [
   ],
   "target_section_label": null,
   "doc": {
-   "di": 268,
+   "di": 269,
    "title": "Medicaid Policy: Miller Trust | IN.gov",
    "url": "https://www.in.gov/fssa/ompp/miller-trust",
    "program": "Medicaid",
@@ -549,7 +549,7 @@ window.BB_PINS = [
   ],
   "target_section_label": null,
   "doc": {
-   "di": 1198,
+   "di": 1201,
    "title": "IHCP Provider Reference Module: Vision Services (PROMOD00051)",
    "url": "https://www.in.gov/medicaid/providers/files/vision-services.pdf",
    "program": "General",
@@ -622,7 +622,7 @@ window.BB_PINS = [
   ],
   "target_section_label": "Section 4.5: Entrance Into FS Waiver Program",
   "doc": {
-   "di": 1180,
+   "di": 1183,
    "title": "DDRS HCBS Waivers Provider Module",
    "url": "http://www.in.gov/medicaid/providers/files/modules/ddrs-hcbs-waivers.pdf",
    "program": "General",
@@ -657,7 +657,7 @@ window.BB_PINS = [
   ],
   "target_section_label": "Section 9.27: Respite for FS and CIH Waivers",
   "doc": {
-   "di": 1180,
+   "di": 1183,
    "title": "DDRS HCBS Waivers Provider Module",
    "url": "http://www.in.gov/medicaid/providers/files/modules/ddrs-hcbs-waivers.pdf",
    "program": "General",
@@ -738,7 +738,7 @@ window.BB_PINS = [
   ],
   "target_section_label": "Sections 9.25-9.26: Residential Habilitation and Support (CIH)",
   "doc": {
-   "di": 1180,
+   "di": 1183,
    "title": "DDRS HCBS Waivers Provider Module",
    "url": "http://www.in.gov/medicaid/providers/files/modules/ddrs-hcbs-waivers.pdf",
    "program": "General",
@@ -777,7 +777,7 @@ window.BB_PINS = [
   ],
   "target_section_label": "Section 9.32: Vehicle Modifications for FS and CIH Waivers",
   "doc": {
-   "di": 1180,
+   "di": 1183,
    "title": "DDRS HCBS Waivers Provider Module",
    "url": "http://www.in.gov/medicaid/providers/files/modules/ddrs-hcbs-waivers.pdf",
    "program": "General",
@@ -838,7 +838,7 @@ window.BB_PINS = [
   ],
   "target_section_label": "Sections 6.9 / 9.30 and the LRI payment bars",
   "doc": {
-   "di": 1180,
+   "di": 1183,
    "title": "DDRS HCBS Waivers Provider Module",
    "url": "http://www.in.gov/medicaid/providers/files/modules/ddrs-hcbs-waivers.pdf",
    "program": "General",
