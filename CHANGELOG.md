@@ -1,5 +1,13 @@
 # Change log - Indiana FSSA Policy Library (offline pages)
 
+## 2026-11-25 (generation g0023: weekly source update)
+
+- Weekly source check against the 2026-11-18 baseline fingerprints. 184 documents refreshed with their current source text, including 10 PDFs whose live downloads matched their fingerprints before folding (the IHCP module PDFs among them).
+- Figures gate 49/49. One figure re-anchored with its value unchanged: the Indiana SNAP resource limit stays $5,000; its registered source is now the FSSA Resource Guide, because the FNS broad-based categorical eligibility chart no longer lists an Indiana row.
+- Probes: gate PASS (all yardstick sets at expected values, no unaccepted rank-1 losses), functional probes 85/85, did-you-mean all pass.
+- The document count moves 6,209 to 6,207 through the duplicate rules, as refreshed texts changed which copies are exact duplicates; the 18 layer pins were remapped to the shifted document list, each matched to exactly one document.
+- Newly dead at source (last good text stays in the library): two in.gov IHCDA pages.
+
 ## 2026-11-11 (generation g0021: weekly source update)
 
 - Weekly source check against the 2026-11-04 baseline fingerprints. 303 documents refreshed with their current source text (301 pages and 2 PDFs), including a Medicare wording change ("does not" to "doesn't") across the coverage pages, updated Indiana FSSA pages, and the DDRS HCBS waivers module and CMS Program Integrity manual chapter 3 PDFs.
