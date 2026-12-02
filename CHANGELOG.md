@@ -1,5 +1,13 @@
 # Change log - Indiana FSSA Policy Library (offline pages)
 
+## 2026-12-02 (generation g0024: weekly source update)
+
+- Weekly source check against the 2026-11-25 baseline fingerprints. 144 documents refreshed with their current source text, including 10 PDFs whose live downloads matched their fingerprints before folding (six Indiana DFR policy manual chapters, the 2026 Medicaid manual transmittal, and three IHCP module PDFs).
+- Figures gate 49/49: no figure in the registry moved.
+- Probes: gate PASS (all yardstick sets at or above expected values, no unaccepted rank-1 losses), functional probes all pass, did-you-mean all pass.
+- The document count moves 6,207 to 6,206 through the duplicate rules, as refreshed texts changed which copies are exact duplicates; the 18 layer pins were remapped to the shifted document list, each matched to exactly one document.
+- No sources newly dead this cycle (125 dead at source, unchanged; last good text stays in the library).
+
 ## 2026-11-25 (generation g0023: weekly source update)
 
 - Weekly source check against the 2026-11-18 baseline fingerprints. 184 documents refreshed with their current source text, including 10 PDFs whose live downloads matched their fingerprints before folding (the IHCP module PDFs among them).
