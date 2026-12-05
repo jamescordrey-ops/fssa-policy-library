@@ -2,7 +2,7 @@
 
 *Unofficial reference library: not an official FSSA product.*
 
-[![site: live](https://img.shields.io/badge/site-live-brightgreen)](https://jamescordrey-ops.github.io/fssa-medicaid-search/) ![documents: 6,209](https://img.shields.io/badge/documents-6%2C209-blue) ![corpus: g0020 · Nov 4, 2026](https://img.shields.io/badge/corpus-g0020_%C2%B7_Nov_4%2C_2026-informational) [![Built with AI](https://img.shields.io/badge/Built_with-AI-blueviolet)](#rebuilding)
+[![site: live](https://img.shields.io/badge/site-live-brightgreen)](https://jamescordrey-ops.github.io/fssa-medicaid-search/) ![documents: 6,209](https://img.shields.io/badge/documents-6%2C209-blue) ![corpus: g0020 · Nov 4, 2026](https://img.shields.io/badge/corpus-g0020_%C2%B7_Nov_4%2C_2026-informational) [![Built with AI](https://img.shields.io/badge/Built_with-AI-blueviolet)](#rebuilding) ![License](https://img.shields.io/badge/license-public%20records-green) ![Last commit](https://img.shields.io/github/last-commit/jamescordrey-ops/fssa-policy-library) ![Top language](https://img.shields.io/github/languages/top/jamescordrey-ops/fssa-policy-library) ![Stars](https://img.shields.io/github/stars/jamescordrey-ops/fssa-policy-library)
 
 An Indiana search tool for FSSA, Medicaid, and Medicare policy
 documents. One project with two faces, both working over the same
